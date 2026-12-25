@@ -1,5 +1,7 @@
 # MiniCPM 4.7 Ultra (CIRU HALO AGENT): local server
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 This repo downloads, installs and serves
 [`jcbtc/MiniCPM-4.7-Ultra-CIRU-HALO-AGENT`](https://huggingface.co/jcbtc/MiniCPM-4.7-Ultra-CIRU-HALO-AGENT)
 as an OpenAI-compatible API on **`0.0.0.0:8000`**, all with one script.
@@ -197,3 +199,7 @@ Run `./run.sh logs` (see the notes below for where the log file lives).
 - Model: <https://huggingface.co/jcbtc/MiniCPM-4.7-Ultra-CIRU-HALO-AGENT>
 - Upstream install guide: [`docs/INSTALL.md`](https://huggingface.co/jcbtc/MiniCPM-4.7-Ultra-CIRU-HALO-AGENT/blob/main/docs/INSTALL.md)
 - Base model: <https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B>
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
